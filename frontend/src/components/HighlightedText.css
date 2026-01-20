@@ -1,0 +1,22 @@
+.highlighted-text {
+  padding: 15px;
+  border-radius: 6px;
+  line-height: 1.8;
+  font-size: 16px;
+  color: #333;
+}
+
+.highlight-low {
+  background: #e8f5e9;
+  border-left: 4px solid #4caf50;
+}
+
+.highlight-medium {
+  background: #fff3e0;
+  border-left: 4px solid #ff9800;
+}
+
+.highlight-high {
+  background: #ffebee;
+  border-left: 4px solid #f44336;
+}
